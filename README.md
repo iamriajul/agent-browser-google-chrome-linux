@@ -25,22 +25,9 @@ The fix is to copy the profile and launch from the copy. This skill bakes in tha
 
 ## Installation
 
-### Option 1: Via Claude Code plugin (recommended)
-
 ```bash
-claude install https://github.com/riajul/agent-browser-google-chrome-linux
+npx skills add https://github.com/iamriajul/agent-browser-google-chrome-linux
 ```
-
-### Option 2: Manual
-
-Copy `SKILL.md` into your Claude Code skills directory:
-
-```bash
-mkdir -p ~/.claude/skills/agent-browser-google-chrome-linux
-cp SKILL.md ~/.claude/skills/agent-browser-google-chrome-linux/
-```
-
-Or place it in a project-local `.claude/skills/` folder.
 
 ## Usage
 
